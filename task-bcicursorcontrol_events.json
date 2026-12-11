@@ -1,0 +1,30 @@
+{
+  "trial_type": {
+    "Description": "BCI cursor control task condition",
+    "Levels": {
+      "cursor_1d_lr": "1D horizontal left/right cursor control task",
+      "cursor_1d_ud": "1D vertical up/down cursor control task",
+      "cursor_2d": "2D horizontal+vertical cursor control task"
+    }
+  },
+  "target_code": {
+    "Description": "Numeric target screen position identifier within task"
+  },
+  "trial_outcome": {
+    "Description": "Online BCI cursor trial outcome",
+    "Levels": {
+      "hit": "Target hit",
+      "miss": "Target missed or timeout"
+    }
+  },
+  "artifact_flag": {
+    "Description": "Upstream trial artifact flag",
+    "Levels": {
+      "clean": "No trial artifact flagged",
+      "artifact": "Trial artifact flagged"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based sample offset in concatenated 1000 Hz recording"
+  }
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS 1.9.0 curation from Figshare 10.6084/m9.figshare.13123148.v1 (Version 1, CC-BY-4.0): converted all 598 62-channel 1000 Hz MATLAB session files across 62 participants (615.5189 h, 269099 BCI trials) into scrubbed 24-bit BDF recordings with regular-Git NeuralReport QC.
