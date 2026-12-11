@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "James Stieger": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.13123148.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/cercor/bhaa234",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001443",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001443",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "AT009263"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "EB021027"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "NS096761"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "MH114233"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "RF1MH114233"
+    }
+  ],
+  "title": "Human EEG Dataset for Brain-Computer Interface and Meditation",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "384 GB (599 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A longitudinal EEG dataset of sensorimotor-rhythm brain-computer interface (BCI) training from 62 healthy adults, comprising 598 sessions and over 615 hours of 62-channel recordings at 1,000 Hz. The data support research on how mindfulness meditation training affects BCI control and alpha-band neural activity. It is a BIDS conversion of the Figshare deposit accompanying Stieger et al. (2020).",
+  "methods_description": "Participants completed 7-11 sessions of cursor-control BCI training based on sensorimotor rhythms. Scalp EEG was recorded from 62 channels at 1,000 Hz. Original MATLAB files (1x450 trial cells per session, in microvolts) were converted to continuous 24-bit BDF files with anonymized headers, along with BIDS channels, events and JSON sidecars.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+    },
+    {
+      "term": "sensorimotor rhythm"
+    },
+    {
+      "term": "alpha band"
+    }
+  ],
+  "source_hash": "7ddc7598910f12388e733ded34429857636a1803c690ed7548ab48d0bd157481"
+}
