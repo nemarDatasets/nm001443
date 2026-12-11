@@ -1,0 +1,32 @@
+{
+  "Name": "Human EEG Dataset for Brain-Computer Interface and Meditation",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "James Stieger"
+  ],
+  "HowToAcknowledge": "Please cite Stieger, J. R., Engel, S., Jiang, H., Cline, C. C., Kreitzer, M. J., & He, B. (2020). Mindfulness Improves Brain-Computer Interface Performance by Increasing Control Over Neural Activity in the Alpha Band. Cerebral Cortex, 31(1), 426-438 (https://doi.org/10.1093/cercor/bhaa234) and the Figshare dataset (https://doi.org/10.6084/m9.figshare.13123148.v1).",
+  "Funding": [
+    "NIH AT009263",
+    "NIH EB021027",
+    "NIH NS096761",
+    "NIH MH114233",
+    "NIH RF1MH114233"
+  ],
+  "EthicsApprovals": [
+    "All participants provided written informed consent and the study was approved by the Institutional Review Boards of the University of Minnesota and Carnegie Mellon University."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/cercor/bhaa234",
+    "https://figshare.com/articles/dataset/Human_EEG_Dataset_for_Brain-Computer_Interface_and_Meditation/13123148"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.13123148.v1",
+      "URL": "https://figshare.com/articles/dataset/Human_EEG_Dataset_for_Brain-Computer_Interface_and_Meditation/13123148",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}
