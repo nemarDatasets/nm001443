@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human EEG Dataset for Brain-Computer Interface and Meditation",
-  "description": "A BIDS-formatted raw EEG dataset of 598 longitudinal sensorimotor-rhythm brain-computer interface (BCI) training sessions from 62 healthy adults, totaling about 615 hours of recording and 269,099 cursor-control trials. Data were recorded from 62 scalp EEG channels at 1,000 Hz. The study examined how mindfulness meditation training affects BCI performance and control of alpha-band neural activity.",
-  "methods_description": "Participants completed 7-11 sessions of sensorimotor-rhythm BCI cursor-control training with 62-channel scalp EEG sampled at 1,000 Hz. The original MATLAB recordings (1x450 trial cells per session, in microvolts) were converted to continuous 24-bit BDF files with anonymized headers and BIDS-compliant channel, event, and metadata files.",
+  "description": "A BIDS-formatted EEG dataset of 598 longitudinal sensorimotor-rhythm brain-computer interface (BCI) training sessions from 62 healthy adults, recorded with 62 scalp channels at 1,000 Hz. It includes about 615 hours of recording and 269,099 cursor-control trials. The data come from a study of how mindfulness meditation training affects BCI performance and alpha-band neural control.",
+  "methods_description": "Participants completed 7-11 sessions of sensorimotor-rhythm BCI cursor-control training with 62-channel scalp EEG recorded at 1,000 Hz. Original MATLAB recordings were converted to 24-bit BDF files with anonymized headers, along with BIDS channels, EEG sidecar and events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,7 +92,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "7ddc7598910f12388e733ded34429857636a1803c690ed7548ab48d0bd157481"
+  "source_hash": "113a379719150e8ece766e57be50345cb7454b1f65dd622ba1223f16f7da5cc9"
 }
